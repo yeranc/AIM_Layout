@@ -1,0 +1,45 @@
+<mvc:View controllerName="msg.ri.zaimui.controller.Home"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:uxap="sap.uxap"
+    xmlns:layout="sap.ui.layout"
+    xmlns="sap.m">
+
+    <uxap:ObjectPageLayout
+        id="ObjectPageLayout"
+        useIconTabBar="false"
+        upperCaseAnchorBar="false">
+        
+        <!-- Sections -->
+        <uxap:sections>
+            <uxap:ObjectPageSection title="Cycle Monitoring" id="objectPageSection1">
+                <uxap:subSections>
+                    <uxap:ObjectPageSubSection id="objectPageSubSection1">
+                        <uxap:blocks>
+                            <Text id="idCycleMonitorText" text="Cycle Monitoring content goes here." />
+                        </uxap:blocks>
+                    </uxap:ObjectPageSubSection>
+                </uxap:subSections>
+            </uxap:ObjectPageSection>
+
+            <uxap:ObjectPageSection title="Interface" id="objectPageSection2">
+                <uxap:subSections>
+                    <uxap:ObjectPageSubSection id="objectPageSubSection2">
+                        <uxap:blocks>
+                            <Text id="idInterfaceText" text="Interface content goes here." />
+                        </uxap:blocks>
+                    </uxap:ObjectPageSubSection>
+                </uxap:subSections>
+            </uxap:ObjectPageSection>
+
+            <uxap:ObjectPageSection title="Migration" id="objectPageSection3">
+                <uxap:subSections>
+                    <uxap:ObjectPageSubSection id="objectPageSubSection3">
+                        <uxap:blocks>
+                            <Text id="idMigrationText" text="Migration content goes here." />
+                        </uxap:blocks>
+                    </uxap:ObjectPageSubSection>
+                </uxap:subSections>
+            </uxap:ObjectPageSection>
+        </uxap:sections>
+    </uxap:ObjectPageLayout>
+</mvc:View>
